@@ -1,0 +1,25 @@
+{
+  "apps": [
+    {
+      "name": "Проводник",
+      "target": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "name": "Obscure",
+      "target": "D:\\vik\\games run\\Choo-Choo Charles\\Obscure.exe"
+    }
+  ],
+  "hidden": [],
+  "settings": {
+    "scan_start_menu": false,
+    "max_tiles": 15,
+    "soft_edges": true,
+    "edge_width": 0.0275,
+    "blur_radius": 0.014,
+    "corner_radius": 0.1,
+    "blur_mode": "dark",
+    "frame_color": "#7fd4ff",
+    "hud_lag_tau": 0.6,
+    "hud_lag_max": 0.75
+  }
+}
